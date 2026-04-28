@@ -1,0 +1,86 @@
+{
+  "name": "Talha Syed",
+  "location": "Milton, ON",
+  "phone": "647-720-2878",
+  "email": "t_syed@outlook.com",
+  "linkedin": "",
+  "headline": "Oncology Patient Support Specialist",
+  "summary": "Healthcare professional with 3+ years of direct patient support experience in specialty biologics programs, including oncology and rare disease, at Innomar Strategies (Cencora). Skilled in 1:1 patient education, adherence coaching, adverse event documentation, and coordinating care across patients, caregivers, physicians, and pharmacies. Holds an Honours BSc in Biomedical Science, enabling strong clinical literacy and empathetic communication with oncology patients and HCPs. Comfortable with autonomous field-based work, territory management, and CRM documentation in a regulated environment.",
+  "core_competencies": [
+    "Oncology & Specialty Biologics Patient Support",
+    "1:1 Patient Education & Adherence Coaching",
+    "Adverse Event Identification & Documentation",
+    "Care Coordination (Patients, Caregivers, HCPs)",
+    "CRM Documentation (Salesforce)",
+    "Territory & Caseload Management",
+    "Insurance & Reimbursement Navigation",
+    "Clinical Communication & Empathy",
+    "SOP Adherence & Regulatory Compliance",
+    "Microsoft Office (Excel, Word, Outlook)",
+    "Biomedical Science Clinical Literacy",
+    "Cross-functional Stakeholder Collaboration"
+  ],
+  "experience": [
+    {
+      "title": "Case Manager, Patient Support Programs",
+      "company": "Innomar Strategies (Cencora)",
+      "location": "Mississauga, ON",
+      "start_date": "Jul 2022",
+      "end_date": "Present",
+      "relevance": "direct",
+      "bullets": [
+        "Manage a caseload of 1,000+ patients enrolled in specialty biologics programs (oncology, rare disease, immunology), providing individualized support, treatment education, adherence coaching, and continuity-of-care coordination across patients, caregivers, physicians, clinics, and pharmacies.",
+        "Identify, document, and escalate adverse events and adverse drug reactions in compliance with Health Canada pharmacovigilance requirements, maintaining 100% accuracy and zero omissions over 3+ consecutive years.",
+        "Conduct patient and caregiver outreach via phone and written correspondence to support therapy integration, address service concerns, coordinate follow-up visits, and resolve access or coverage barriers.",
+        "Coordinate with field nurses, physicians, insurers, and internal program teams to support treatment authorization, continuity of care, and escalation of complex patient situations.",
+        "Maintain accurate CRM records in Salesforce, documenting patient interactions, follow-up tasks, safety events, and case status throughout the full patient journey.",
+        "Exceeded program KPIs by 150%; contributed to Saskatchewan Drug Switch Project by managing an expanded caseload and supporting controlled transitions for 300+ patients."
+      ]
+    },
+    {
+      "title": "Customer Success Associate & Sales Coordinator",
+      "company": "Ready Auto",
+      "location": "Mississauga, ON",
+      "start_date": "Jun 2017",
+      "end_date": "Sep 2019",
+      "relevance": "transferable",
+      "bullets": [
+        "Managed customer communications, scheduling, and issue resolution in a fast-paced service environment, developing strong empathy, follow-through, and professionalism under pressure.",
+        "Maintained CRM records, tracked service metrics in Excel and Power BI, and developed SOPs to improve workflow consistency."
+      ]
+    },
+    {
+      "title": "Team Lead / Program Coordinator",
+      "company": "Frontier College",
+      "location": "Guelph, ON",
+      "start_date": "Jan 2017",
+      "end_date": "Apr 2019",
+      "relevance": "contextual",
+      "bullets": [
+        "Coordinated 20+ volunteers supporting community educational programs, demonstrating leadership, scheduling, mentoring, and inclusive communication skills."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Honours Bachelor of Science, Biomedical Science",
+      "school": "University of Guelph",
+      "location": "Guelph, ON",
+      "start_date": "Sep 2015",
+      "end_date": "Jun 2019",
+      "notes": "Minor in Business | Dean's Honours List | Honours of Distinction"
+    }
+  ],
+  "certifications": [
+    {"name": "Certification in Pharmacovigilance and Drug Safety", "issuer": "", "year": ""},
+    {"name": "Professional Project Management Certification", "issuer": "Google", "year": ""},
+    {"name": "Data Analytics Certificate", "issuer": "Google", "year": ""},
+    {"name": "Learning Beyond Program for Managers", "issuer": "Cencora", "year": ""}
+  ],
+  "strategic_notes": {
+    "target_narrative": "Field-ready oncology patient support professional with 3+ years of specialty biologics case management and patient education experience",
+    "top_strengths": ["Oncology/specialty biologics patient caseload management — direct match", "1:1 patient education and adherence support — direct match", "Biomedical Science degree — clinical credibility for oncology"],
+    "likely_objections": ["No device technical experience (TTFields) — framed around learning agility and clinical training", "Field-based vs office-based background — addressed via travel willingness and autonomous work style"],
+    "choices_made": ["Led with oncology/specialty patient support to match Novocure's patient-forward mission", "Highlighted adherence coaching language directly from JD", "Included Saskatchewan Drug Switch Project to show capacity under expanded caseload pressure"]
+  }
+}

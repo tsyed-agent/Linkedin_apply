@@ -1,0 +1,85 @@
+{
+  "name": "Talha Syed",
+  "location": "Milton, ON",
+  "phone": "647-720-2878",
+  "email": "t_syed@outlook.com",
+  "linkedin": "",
+  "headline": "Project Coordinator | Medical Communications & Life Sciences",
+  "summary": "Project coordinator with 3+ years of experience managing high-volume, deadline-driven workflows in a regulated pharmaceutical environment. At Innomar Strategies (Cencora), tracked case milestones, maintained CRM documentation, coordinated multi-stakeholder communications, and supported SOP development and quality review processes across patient support programs for specialty biologics. Brings strong organizational discipline, stakeholder communication skills, and a biomedical science foundation that enables confident engagement with life sciences content and medical terminology.",
+  "core_competencies": [
+    "Project Coordination & Timeline Management",
+    "Stakeholder Communication & Status Reporting",
+    "CRM & Project Management Systems (Salesforce)",
+    "Document Submission & MLR Tracking Support",
+    "SOP Development & Process Documentation",
+    "Meeting Coordination & Action Item Tracking",
+    "Data Entry & Database Accuracy",
+    "Microsoft Office (Excel, Word, PowerPoint, Outlook)",
+    "Life Sciences & Medical Terminology",
+    "Cross-functional Team Collaboration",
+    "Attention to Detail & Quality Control",
+    "Issue Escalation & Risk Communication"
+  ],
+  "experience": [
+    {
+      "title": "Case Manager, Patient Support Programs",
+      "company": "Innomar Strategies (Cencora)",
+      "location": "Mississauga, ON",
+      "start_date": "Jul 2022",
+      "end_date": "Present",
+      "relevance": "direct",
+      "bullets": [
+        "Coordinate multi-stakeholder workflows across a portfolio of 1,000+ patient cases in specialty biologics, tracking milestones, documenting updates, and escalating risks in Salesforce CRM to maintain service timelines and program quality standards.",
+        "Prepare and maintain case status reports, follow-up records, and communication logs for program managers and cross-functional stakeholders, ensuring accurate and current project information throughout each case lifecycle.",
+        "Support adverse event documentation review, ensuring submissions are complete, accurate, and submitted within required timelines — maintaining 100% accuracy over 3+ years in compliance with Health Canada standards.",
+        "Developed SOPs, email templates, and training documents to standardize workflows, reduce team backlog, and support onboarding and quality review processes.",
+        "Coordinate scheduling of patient appointments, insurance follow-ups, and stakeholder meetings, managing competing priorities in a fast-paced regulated environment while consistently exceeding KPIs by 150%.",
+        "Build and maintain KPI tracking tools in Excel and Power BI to surface operational trends and support management reporting."
+      ]
+    },
+    {
+      "title": "Customer Success Associate & Sales Coordinator",
+      "company": "Ready Auto",
+      "location": "Mississauga, ON",
+      "start_date": "Jun 2017",
+      "end_date": "Sep 2019",
+      "relevance": "transferable",
+      "bullets": [
+        "Managed customer communications, CRM records, scheduling, and issue resolution; developed SOPs and KPI dashboards to improve workflow consistency and operational efficiency by 20%."
+      ]
+    },
+    {
+      "title": "Team Lead / Program Coordinator",
+      "company": "Frontier College",
+      "location": "Guelph, ON",
+      "start_date": "Jan 2017",
+      "end_date": "Apr 2019",
+      "relevance": "contextual",
+      "bullets": [
+        "Coordinated 20+ volunteers across educational programs, managing scheduling, status communication, and team onboarding."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Honours Bachelor of Science, Biomedical Science",
+      "school": "University of Guelph",
+      "location": "Guelph, ON",
+      "start_date": "Sep 2015",
+      "end_date": "Jun 2019",
+      "notes": "Minor in Business | Dean's Honours List | Honours of Distinction"
+    }
+  ],
+  "certifications": [
+    {"name": "Professional Project Management Certification", "issuer": "Google", "year": ""},
+    {"name": "Certification in Pharmacovigilance and Drug Safety", "issuer": "", "year": ""},
+    {"name": "Data Analytics Certificate", "issuer": "Google", "year": ""},
+    {"name": "Learning Beyond Program for Managers", "issuer": "Cencora", "year": ""}
+  ],
+  "strategic_notes": {
+    "target_narrative": "Detail-oriented project coordinator with pharma industry background and strong workflow coordination, documentation, and stakeholder communication skills",
+    "top_strengths": ["CRM/project tracking in a regulated pharma environment — direct match", "SOP and training documentation — maps to MLR submission tracking and SOPs", "Life sciences/biomedical science background — strong asset for medical communications context"],
+    "likely_objections": ["No prior agency/medical communications experience", "May appear overqualified for 1-2yr requirement"],
+    "choices_made": ["Repositioned Innomar experience as project coordination rather than clinical case management", "Led with timeline management, milestone tracking, and documentation to match PM-focused JD", "Put Google PM cert first in certifications to reinforce coordinator narrative"]
+  }
+}

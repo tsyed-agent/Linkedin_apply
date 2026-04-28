@@ -1,0 +1,120 @@
+# Copy this file to profile.yml and fill in your details.
+# This is the single source of truth for your personal data across all modes.
+# Talha Syed — personal profile for resume generation and job search automation.
+# ──────────────────────────────────────────────────────────────
+
+candidate:
+  full_name: "Talha Syed"
+  email: "t_syed@outlook.com"
+  phone: "647-720-2878"
+  location: "Milton, ON"
+  # linkedin: ""            # Skipped
+  # portfolio_url: ""       # Skipped
+  # github: ""              # Skipped
+  # twitter: ""             # Skipped
+
+  # (Optional) Canva resume design ID for visual CV generation via /career-ops pdf.
+  # Find it in your Canva design URL: https://www.canva.com/design/DAxxxxxxx/...
+  # The ID starts with "D" and is 11 characters long.
+  # canva_resume_design_id: "DAxxxxxxxxx"
+
+# ──────────────────────────────────────────────────────────────
+# Target Roles
+# ──────────────────────────────────────────────────────────────
+target_roles:
+  primary:
+    - "Case Manager / Patient Support"
+    - "Disability Case Coordinator"
+    - "Pharmacovigilance Analyst"
+    - "Health & Benefits Associate"
+    - "Caseworker"
+    - "Program Coordinator"
+
+  archetypes:
+    - name: "Healthcare Case Manager"
+      level: "Mid-Senior"
+      fit: "primary"         # PSP case management, disability coordination, insurance navigation
+    - name: "Pharmacovigilance / Drug Safety Analyst"
+      level: "Mid"
+      fit: "primary"         # AE reporting, Health Canada submissions, source document review
+    - name: "Benefits / Insurance Consultant"
+      level: "Mid"
+      fit: "secondary"       # Multi-provincial reimbursement, carrier coordination, KPI reporting
+    - name: "Healthcare Program Coordinator"
+      level: "Mid-Senior"
+      fit: "secondary"       # Placement coordination, rehab services, stakeholder management
+
+# ──────────────────────────────────────────────────────────────
+# Narrative
+# ──────────────────────────────────────────────────────────────
+narrative:
+  headline: "Healthcare case management professional with expertise in patient support programs, insurance navigation, and adverse event reporting"
+
+  exit_story: >
+    3+ years managing 1,000+ patient caseloads in specialty biologics at Innomar Strategies (Cencora),
+    navigating complex multi-provincial reimbursement systems and reporting adverse events to Health Canada
+    with 100% accuracy. Now pursuing roles that leverage case management, data analytics, and
+    cross-functional coordination in healthcare and benefits.
+
+  superpowers:
+    - "Multi-provincial insurance and reimbursement navigation"
+    - "Adverse event reporting and pharmacovigilance documentation"
+    - "Multi-stakeholder coordination (HCPs, insurers, plan administrators)"
+    - "Data analytics and KPI reporting (Excel, Power BI, Salesforce)"
+    - "SOP development, training delivery, and process optimization"
+
+  proof_points:
+    - name: "Patient Caseload Management"
+      hero_metric: "Managed 1,000+ patients in specialty biologics (oncology, rare disease, immunology)"
+    - name: "Adverse Event Reporting"
+      hero_metric: "100% accuracy in Health Canada AE reporting over 3+ years"
+    - name: "KPI Performance"
+      hero_metric: "Exceeded program KPIs by 150%"
+    - name: "Operational Efficiency"
+      hero_metric: "~20% operational efficiency improvement through workflow optimization at Ready Auto"
+
+location:
+  country: "Canada"
+  city: "Milton"
+  timezone: "EST"
+  visa_status: "No sponsorship needed"
+
+# ──────────────────────────────────────────────────────────────
+# Languages
+# ──────────────────────────────────────────────────────────────
+languages:
+  - "English"
+  - "Urdu"
+  - "Punjabi"
+  - "Hindi"
+  # Note: Does NOT speak French
+
+# ──────────────────────────────────────────────────────────────
+# Education
+# ──────────────────────────────────────────────────────────────
+education:
+  - degree: "Honours BSc Biomedical Science"
+    institution: "University of Guelph"
+    dates: "Sep 2015 - Jun 2019"
+    details: "Minor in Business | Dean's Honours List | Honours of Distinction"
+
+# ──────────────────────────────────────────────────────────────
+# Certifications (verified only)
+# ──────────────────────────────────────────────────────────────
+certifications:
+  - "Certification in Pharmacovigilance and Drug Safety"
+  - "Professional Project Management Certification - Google"
+  - "Data Analytics Certificate - Google"
+  - "Learning Beyond Program for Managers - Cencora"
+
+compensation:
+  target_range: "60,000 - 90,000"          # Fill in your target total comp range
+  currency: "CAD"
+  minimum: "50,000"               # Fill in your walk-away number
+  location_flexibility: "Hybrid or remote preferred; willing to commute to Toronto"
+
+location:
+  country: "Canada"
+  city: "Milton"
+  timezone: "EST"
+  visa_status: "Authorized to work in Canada; no sponsorship required"

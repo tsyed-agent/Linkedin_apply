@@ -1,0 +1,86 @@
+{
+  "name": "Talha Syed",
+  "location": "Milton, ON",
+  "phone": "647-720-2878",
+  "email": "t_syed@outlook.com",
+  "linkedin": "",
+  "headline": "Program Coordinator | Patient Support Programs",
+  "summary": "Healthcare program coordinator with 3+ years of experience in specialty pharmaceutical patient support programs, adverse event reporting, and multi-stakeholder coordination within a regulated environment. At Innomar Strategies (Cencora), managed a caseload of 1,000+ patients in specialty biologics, reported adverse events to Health Canada with 100% accuracy, and coordinated care across physicians, pharmacies, insurers, and field nurses. Brings strong CRM documentation discipline, reimbursement navigation expertise, and a track record of exceeding program KPIs in fast-paced, compliance-driven settings.",
+  "core_competencies": [
+    "Patient Support Program Coordination",
+    "Adverse Event Reporting (Health Canada)",
+    "CRM Documentation (Salesforce)",
+    "Pharmacy & Physician Stakeholder Coordination",
+    "Insurance & Reimbursement Navigation",
+    "Call Centre & Inbound Triage",
+    "Data Entry & Data Integrity",
+    "SOP Adherence & Development",
+    "KPI Tracking & Reporting",
+    "Microsoft Excel & Power BI",
+    "Confidentiality & PIPEDA Compliance",
+    "Process Improvement"
+  ],
+  "experience": [
+    {
+      "title": "Case Manager, Patient Support Programs",
+      "company": "Innomar Strategies (Cencora)",
+      "location": "Mississauga, ON",
+      "start_date": "Jul 2022",
+      "end_date": "Present",
+      "relevance": "direct",
+      "bullets": [
+        "Serve as a central liaison for 1,000+ patients in specialty biologics programs, coordinating with physicians, pharmacies, field nurses, insurers, and internal scheduling teams to support treatment access and continuity of care.",
+        "Identify, document, and report adverse events and adverse drug reactions to Health Canada through internal pharmacovigilance processes, maintaining 100% accuracy and zero omissions over 3+ years in compliance with regulatory standards.",
+        "Triage inbound patient and HCP inquiries, assess urgency, and route or resolve issues in accordance with program SOPs — consistently exceeding program KPIs by 150%.",
+        "Manage CRM case records in Salesforce, including patient updates, referral intake, pharmacy requests, escalations, and follow-up tasks, maintaining data accuracy and integrity across the full patient journey.",
+        "Conduct insurance and coverage assessments across public and private plans, coordinating with carriers and internal teams to navigate access barriers and facilitate treatment authorization.",
+        "Develop and maintain SOPs, email templates, and training resources to standardize documentation workflows and support staff onboarding and audit readiness."
+      ]
+    },
+    {
+      "title": "Customer Success Associate & Sales Coordinator",
+      "company": "Ready Auto",
+      "location": "Mississauga, ON",
+      "start_date": "Jun 2017",
+      "end_date": "Sep 2019",
+      "relevance": "transferable",
+      "bullets": [
+        "Managed customer communications, CRM documentation, scheduling, and issue resolution in a high-volume service environment, contributing to a 20% improvement in operational efficiency.",
+        "Built and maintained KPI dashboards in Excel and Power BI; developed SOPs to standardize workflows and improve team accountability."
+      ]
+    },
+    {
+      "title": "Team Lead / Program Coordinator",
+      "company": "Frontier College",
+      "location": "Guelph, ON",
+      "start_date": "Jan 2017",
+      "end_date": "Apr 2019",
+      "relevance": "contextual",
+      "bullets": [
+        "Coordinated 20+ volunteers supporting literacy and numeracy programs for 100+ students, managing scheduling, communication, and program consistency."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Honours Bachelor of Science, Biomedical Science",
+      "school": "University of Guelph",
+      "location": "Guelph, ON",
+      "start_date": "Sep 2015",
+      "end_date": "Jun 2019",
+      "notes": "Minor in Business | Dean's Honours List | Honours of Distinction"
+    }
+  ],
+  "certifications": [
+    {"name": "Certification in Pharmacovigilance and Drug Safety", "issuer": "", "year": ""},
+    {"name": "Professional Project Management Certification", "issuer": "Google", "year": ""},
+    {"name": "Data Analytics Certificate", "issuer": "Google", "year": ""},
+    {"name": "Learning Beyond Program for Managers", "issuer": "Cencora", "year": ""}
+  ],
+  "strategic_notes": {
+    "target_narrative": "Patient support program coordinator with direct Specialty Rx experience, AE reporting, and CRM discipline",
+    "top_strengths": ["AE reporting to Health Canada — direct match", "1000+ patient caseload in specialty biologics — mirrors Bayshore Specialty Rx", "CRM/Salesforce triage and data integrity — direct match"],
+    "likely_objections": ["Contract role — candidate may want permanent (not raised)", "Innomar title differs from coordinator"],
+    "choices_made": ["Led with patient support and AE reporting bullets to directly mirror JD requirements", "Included insurance/reimbursement navigation as Bayshore specifically values this"]
+  }
+}
